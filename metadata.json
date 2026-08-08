@@ -1,0 +1,6 @@
+{
+  "name": "VaaniFlow AI",
+  "description": "India-first AI Voice Agent platform for modern businesses with Hindi, English and Hinglish support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
